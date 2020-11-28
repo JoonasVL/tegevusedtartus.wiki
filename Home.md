@@ -1,4 +1,4 @@
-**# Tere tulemast tegevused Tartus wikisse!**
+# ** Tere tulemast tegevused Tartus wikisse!**
 ## ** Mis on meie projekti eesmärk?**
 Meie projekti eesmärgiks on veebilehe külastajatele näidata erinevaid võimalusi, kus Tartus saab aega veeta. Kas oled põline tartlane või plaanid tulevikus nädalavahetuseks maalilisse ülikoolilinna tulla, meie veebileht on siin selleks, et Teid aidata! 
 ## **Kes me oleme?**
